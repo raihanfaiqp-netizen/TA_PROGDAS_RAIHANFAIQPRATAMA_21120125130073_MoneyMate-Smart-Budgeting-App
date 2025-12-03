@@ -1,0 +1,621 @@
+/* File: css/style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #2b2b2b;
+    color: #ffffff;
+    line-height: 1.6;
+    padding-bottom: 80px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== HEADER ===== */
+header {
+    margin-bottom: 20px;
+    padding: 15px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #c8e6c9;
+    font-size: 28px;
+}
+
+header h2 {
+    color: #c8e6c9;
+    font-size: 24px;
+}
+
+.back-btn {
+    color: #4CAF50;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu-icon, .search-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: #c8e6c9;
+    text-decoration: none;
+}
+
+/* ===== BALANCE SUMMARY ===== */
+.balance-summary {
+    background: #3a3a3a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.balance-total {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+.balance-details {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.balance-details small {
+    display: block;
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 5px;
+}
+
+.expense {
+    color: #ff5252;
+}
+
+.income {
+    color: #4CAF50;
+}
+
+/* ===== MONTH NAVIGATION ===== */
+.month-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+
+.current-month {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-arrow {
+    color: #4CAF50;
+    text-decoration: none;
+    font-size: 24px;
+    padding: 5px 15px;
+}
+
+.nav-arrow:hover {
+    background: #3a3a3a;
+    border-radius: 5px;
+}
+
+/* ===== TRANSACTIONS LIST ===== */
+.transactions-list {
+    margin-bottom: 30px;
+}
+
+.date-group {
+    margin-bottom: 20px;
+}
+
+.date-header {
+    background: #3a3a3a;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #c8e6c9;
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    background: #3a3a3a;
+    padding: 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.transaction-item:hover {
+    background: #424242;
+}
+
+.trans-icon {
+    font-size: 32px;
+    margin-right: 15px;
+}
+
+.trans-info {
+    flex: 1;
+}
+
+.trans-category {
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.trans-account {
+    font-size: 13px;
+    color: #999;
+}
+
+.trans-note {
+    font-size: 12px;
+    color: #888;
+    font-style: italic;
+    margin-top: 3px;
+}
+
+.trans-amount {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.trans-amount.expense {
+    color: #ff5252;
+}
+
+.trans-amount.income {
+    color: #4CAF50;
+}
+
+.trans-menu {
+    display: flex;
+    gap: 10px;
+}
+
+.trans-menu a {
+    color: #999;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.trans-menu a:hover {
+    color: #fff;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+    font-style: italic;
+}
+
+/* ===== FLOATING ADD BUTTON ===== */
+.btn-add {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: #4CAF50;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 32px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s, background 0.3s;
+    z-index: 100;
+}
+
+.btn-add:hover {
+    background: #4CAF50;
+    transform: scale(1.1);
+}
+
+/* ===== BOTTOM NAVIGATION ===== */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #1a1a1a;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #888;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.nav-item.active {
+    color: #4CAF50;
+}
+
+.nav-item:hover {
+    color: #4CAF50;
+}
+
+.nav-icon {
+    font-size: 24px;
+    margin-bottom: 3px;
+}
+
+.nav-label {
+    font-size: 11px;
+}
+
+/* ===== FORM STYLES ===== */
+.transaction-form, .add-account-form, .add-category-form {
+    background: #3a3a3a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #c8e6c9;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: #2b2b2b;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 5px;
+    color: #c8e6c9;
+}
+
+.form-row input,
+.form-row select {
+    width: 100%;
+    padding: 12px;
+    background: #2b2b2b;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* ===== KALKULATOR ===== */
+.calculator {
+    margin-bottom: 20px;
+}
+
+.calc-display {
+    width: 100%;
+    padding: 20px;
+    font-size: 32px;
+    text-align: right;
+    background: #2b2b2b;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.calc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.calc-grid button {
+    padding: 20px;
+    font-size: 24px;
+    background: #3a3a3a;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.calc-grid button:hover {
+    background: #4a4a4a;
+}
+
+.calc-grid button:active {
+    background: #555;
+}
+
+.btn-clear {
+    background: #f44336 !important;
+}
+
+.btn-clear:hover {
+    background: #d32f2f !important;
+}
+
+/* ===== TYPE SELECTOR ===== */
+.type-selector {
+    display: flex;
+    gap: 10px;
+}
+
+.type-option {
+    flex: 1;
+}
+
+.type-option input[type="radio"] {
+    display: none;
+}
+
+.type-option span {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    background: #2b2b2b;
+    border: 2px solid #555;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.type-option input[type="radio"]:checked + .expense-btn {
+    background: #ff5252;
+    border-color: #ff5252;
+    color: white;
+}
+
+.type-option input[type="radio"]:checked + .income-btn {
+    background: #4CAF50;
+    border-color: #4CAF50;
+    color: white;
+}
+
+/* ===== BUTTONS ===== */
+.btn-submit, .btn-add-account, .btn-add-category {
+    width: 100%;
+    padding: 15px;
+    background: #4CAF50;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-bottom: 10px;
+}
+
+.btn-submit:hover, .btn-add-account:hover, .btn-add-category:hover {
+    background: #45a049;
+}
+
+.btn-cancel {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #666;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.btn-cancel:hover {
+    background: #777;
+}
+
+/* ===== ACCOUNTS LIST ===== */
+.accounts-list, .categories-section {
+    margin-bottom: 30px;
+}
+
+.accounts-list h3, .section-title {
+    color: #c8e6c9;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.account-card {
+    display: flex;
+    align-items: center;
+    background: #3a3a3a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #555;
+}
+
+.account-icon {
+    font-size: 40px;
+    margin-right: 15px;
+}
+
+.account-info {
+    flex: 1;
+}
+
+.account-name {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.account-balance {
+    color: #4CAF50;
+    font-size: 16px;
+}
+
+.account-menu {
+    font-size: 24px;
+}
+
+.account-menu a {
+    color: #999;
+    text-decoration: none;
+}
+
+/* ===== CATEGORIES ===== */
+.categories-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #3a3a3a;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.category-icon {
+    font-size: 36px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.category-name {
+    font-size: 14px;
+}
+
+/* ===== ADD FORM SECTION ===== */
+.add-form-section {
+    background: #3a3a3a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.add-form-section h3 {
+    color: #c8e6c9;
+    margin-bottom: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .calc-grid button {
+        padding: 15px;
+        font-size: 20px;
+    }
+    
+    .categories-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== FORCE CENTER H3 IN ADD FORM ===== */
+.add-form-section {
+    text-align: center !important;
+}
+
+.add-form-section h3 {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 auto 15px auto !important;
+}
+
+.section-title {
+    text-align: center !important;
+    width: 100%;
+    display: block;
+}
+
+.header-center {
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+    width: 100%;
+}
+
+.header-center h1 {
+    text-align: center !important;
+    width: 100%;
+}
+
+/* ===== FIX LABEL DI KIRI ATAS ===== */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start !important;
+}
+
+.form-row label {
+    text-align: left !important;
+    width: auto !important;
+    margin-bottom: 6px !important;
+    padding-left: 3px !important;
+}
